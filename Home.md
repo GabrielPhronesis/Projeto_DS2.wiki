@@ -1,4 +1,4 @@
-### Barbeiro em Casa
+### Aplicativo Barbearia
 
 Funcionalidade:
 
