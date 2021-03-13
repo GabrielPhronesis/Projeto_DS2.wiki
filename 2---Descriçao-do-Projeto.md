@@ -14,3 +14,13 @@
 
 ## AnaliseAprovação
 > * resultado: boolean
+
+## Serviço
+> * preço: Integer
+> * data: Data
+
+## Pagamento
+> * tipoDePagamento: String
+
+## Recibo
+> * validalção: boolean
