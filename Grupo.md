@@ -5,6 +5,6 @@
 ## Gabriel Pennella Chequer
 ### TIA:32040377
 
-![CARRO](https://quatrorodas.abril.com.br/wp-content/uploads/2020/03/dscf5856.dng_-e1588959378786.jpg?quality=70&strip=info)
+![CARRO](https://graduacao.mackenzie.br/pluginfile.php/2934/user/icon/moove/f1?rev=532940")
 ## Gustavo Rodriguez Braghetti
 ### TIA:32057725
