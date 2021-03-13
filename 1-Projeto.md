@@ -1,6 +1,5 @@
 # Pediu Cortou
 
-## Sobre
 
 Neste período que estamos passando, muitos comerciantes tiveram que fechar suas lojas por conta da pandemia e o nosso projeto tem como proposta em ajudar no caso os cabeleireiros e barbeiros que tiveram que fechar seus comércios.  
 
