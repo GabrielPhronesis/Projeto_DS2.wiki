@@ -7,7 +7,3 @@ Funcionalidade:
 - Marcar horário no estabelecimento;
 
 
-Nomes:
-Gabriel Soares Diniz 32049536
-Gabriel Pennella Chequer 32040377
-Gustavo Rodriguez Braghetti 32057725
