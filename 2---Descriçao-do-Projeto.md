@@ -6,11 +6,11 @@
 > * localização: Integer
 
 ## Profissional
-nome: String
-cpf: String
-dataNascimento: Data
-avaliação: Integer
-licalDeAtuação: String
+> * nome: String
+> * cpf: String
+> * dataNascimento: Data
+> * avaliação: Integer
+> * licalDeAtuação: String
 
 ## AnaliseAprovação
-resultado: boolean
+> * resultado: boolean
