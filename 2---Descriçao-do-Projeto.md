@@ -35,12 +35,6 @@
 > * saldo: Money
 > * notaAvaliação: Integer
 
-## Catalogo
-
-## Serviços
-> * preço: Money
-> * tipoServiço: tipoServiço
-
 ## PessoaFisica
 > * cpf: String
 
@@ -48,6 +42,13 @@
 > * razao_social: String
 > * cnpj: String
 > * tipoNegocio: tipoNegocio
+
+## Catalogo
+> 
+
+## Serviços
+> * preço: Money
+> * tipoServiço: tipoServiço
 
 ## Pedido
 > * codigoPedido: String
