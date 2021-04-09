@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/820389075022118975/830201867535515668/unknown.png)
 # Pediu Cortou
 
 
