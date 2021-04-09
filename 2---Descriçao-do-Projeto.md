@@ -77,3 +77,13 @@
 > * ME
 > * SIMPLES NACIONAL
 
+### tipoServiço
+> * BARBA
+> * CABELO
+> * PINTURA
+
+### status
+> * AGENDADO
+> * CONCLUIDO
+> * EM ANDAMENTO
+> * CANCELADO
