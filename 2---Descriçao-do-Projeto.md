@@ -69,11 +69,10 @@
 
 ## notaFiscal
 > * tributo: money
-
+***
 ## Enumeration
-***
- ### tipoNegocio
-***
+
+### tipoNegocio
 > * MEI
 > * ME
 > * SIMPLES NACIONAL
