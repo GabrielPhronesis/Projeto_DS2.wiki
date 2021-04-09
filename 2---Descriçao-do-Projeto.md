@@ -44,7 +44,7 @@
 > * tipoNegocio: tipoNegocio
 
 ## Catalogo
-> 
+> *
 
 ## Serviços
 > * preço: Money
@@ -69,3 +69,12 @@
 
 ## notaFiscal
 > * tributo: money
+
+## Enumeration
+***
+> * tipoNegocio
+***
+> * MEI
+> * ME
+> * SIMPLES NACIONAL
+
