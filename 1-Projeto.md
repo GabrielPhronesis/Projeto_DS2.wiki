@@ -1,6 +1,4 @@
-![](https://cdn.discordapp.com/attachments/820389075022118975/830222147925835786/NA_REGUA.png)
-# Pediu Cortou
-
+![](https://cdn.discordapp.com/attachments/820389075022118975/830222913541767249/NAREGUA2.png)
 
 Neste período que estamos passando, muitos comerciantes tiveram que fechar suas lojas por conta da pandemia e o nosso projeto tem como proposta em ajudar no caso os cabeleireiros e barbeiros que tiveram que fechar seus comércios.  
 
