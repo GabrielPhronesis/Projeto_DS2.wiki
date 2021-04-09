@@ -3,24 +3,68 @@
 ## Cliente
 > * nome: String
 > * cpf: String
-> * localização: Integer
+> * email: String
+> * telefone: String
+> * notaAvaliação: Integer
+
+## Cartão
+> * nome: String
+> * bandeira: String
+> * numeroCartao: String
+> * Validade: Data
+> * CodigoSegurança: String
+
+## Endereço
+> * rua: String
+> * numero: String
+> * bairro: String
+> * cidade: String
+> * uf: String
+> * cep: String
+> * complemento: String
+> * referencia: String
+
+## Avaliação
+> * codigoPedido: String
+> * nota: Integer
 
 ## Profissional
 > * nome: String
+> * email: String
+> * telefone: String
+> * saldo: Money
+> * notaAvaliação: Integer
+
+## Catalogo
+
+## Serviços
+> * preço: Money
+> * tipoServiço: tipoServiço
+
+## PessoaFisica
 > * cpf: String
-> * dataNascimento: Data
-> * avaliação: Integer
-> * licalDeAtuação: String
 
-## AnaliseAprovação
-> * resultado: boolean
+## PessoaJuridica
+> * razao_social: String
+> * cnpj: String
+> * tipoNegocio: tipoNegocio
 
-## Serviço
-> * preço: Integer
-> * data: Data
+## Pedido
+> * codigoPedido: String
+> * valorPedido: money
+> * endereçoAtendimento: Endereço
+> * status: status
+> * dataPedido: Data
+> * listaServiços: Serviços
 
 ## Pagamento
-> * tipoDePagamento: String
+> * valorTotal: money
+> * cartao: Cartão
 
-## Recibo
-> * validalção: boolean
+## Financeiro
+> * aprovado: Boolean
+> * taxaAplicativo: money
+> * valorLiquido: money
+
+## notaFiscal
+> * tributo: money
