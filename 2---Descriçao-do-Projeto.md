@@ -72,18 +72,13 @@
 ***
 ## Enumeration
 
-### tipoNegocio
-> * MEI
-> * ME
-> * SIMPLES NACIONAL
-
 ### tipoServiço
 > * BARBA
 > * CABELO
 > * PINTURA
 
 ### status
-> * AGENDADO
+> * ESPERANDO APROVAÇÃO
 > * CONCLUIDO
 > * EM ANDAMENTO
 > * CANCELADO
