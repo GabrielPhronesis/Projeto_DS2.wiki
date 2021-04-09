@@ -72,7 +72,7 @@
 
 ## Enumeration
 ***
-> * tipoNegocio
+> * # tipoNegocio
 ***
 > * MEI
 > * ME
