@@ -41,7 +41,7 @@
 ## PessoaJuridica
 > * razao_social: String
 > * cnpj: String
-> * tipoNegocio: tipoNegocio
+> * sistemaTributação: String
 
 ## Catalogo
 > *
