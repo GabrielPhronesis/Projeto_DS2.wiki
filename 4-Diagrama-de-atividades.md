@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/820389075022118975/830240664624955392/NAREGUA_DDA.png)
 ## 2.0
 ### Video: https://www.youtube.com/watch?v=NspZkR3w0m0&ab_channel=GustavoBraghetti
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830196007823867924/unknown.png)
