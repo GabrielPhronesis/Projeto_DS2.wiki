@@ -48,19 +48,20 @@
 
 ## Serviços
 > * preço: Money
-> * tipoServiço: tipoServiço
+> * tipoServiço: String
 
 ## Pedido
 > * codigoPedido: String
 > * valorPedido: money
 > * endereçoAtendimento: Endereço
-> * status: status
+> * status: estadoServiço
 > * dataPedido: Data
 > * listaServiços: Serviços
 
 ## Pagamento
 > * valorTotal: money
 > * cartao: Cartão
+> * estadoPagamento: estadoPagamento
 
 ## Financeiro
 > * aprovado: Boolean
@@ -72,12 +73,13 @@
 ***
 ## Enumeration
 
-### tipoServiço
-> * BARBA
-> * CABELO
-> * PINTURA
+### estadoPagamento
+> * CONFIRMAÇÃO DO CARTÃO
+> * PAGAMENTO REALIZADO
+> * PAGAMENTO CONCLUIDO
+> * PAGAMENTO ESTORNADO
 
-### status
+### estadoServiço
 > * ESPERANDO APROVAÇÃO
 > * CONCLUIDO
 > * EM ANDAMENTO
