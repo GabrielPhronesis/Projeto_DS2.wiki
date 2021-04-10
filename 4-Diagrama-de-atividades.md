@@ -1,6 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830240664624955392/NAREGUA_DDA.png)
 
 ***
+
 ## 2.0
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830196007823867924/unknown.png)
 
@@ -11,9 +12,11 @@
 
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830274902661660712/NAREGUA_Videos.png)
 
-### Video: https://www.youtube.com/watch?v=fpqWMzAFOfc&ab_channel=GustavoBraghetti
-1.0
+### 2.0 - Video: https://www.youtube.com/watch?v=NspZkR3w0m0&ab_channel=GustavoBraghetti
 
-### Video: https://www.youtube.com/watch?v=NspZkR3w0m0&ab_channel=GustavoBraghetti
-2.0
+
+### 1.0 - Video: https://www.youtube.com/watch?v=fpqWMzAFOfc&ab_channel=GustavoBraghetti
+
+
+
 
