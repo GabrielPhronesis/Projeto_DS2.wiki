@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830238189896859658/NAREGUA_DescripPROJ.png)
 ***
-![](https://cdn.discordapp.com/attachments/764343800591941644/830271635163971606/NAREGUA_Classes.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/830273239468343296/NAREGUA_Classes.png)
 
 ## Cliente
 > * nome: String
