@@ -73,7 +73,7 @@
 ## notaFiscal
 > * tributo: money
 ***
-## Enumeration
+![](https://cdn.discordapp.com/attachments/820389075022118975/830273755359739924/NAREGUA_Enumeration.png)
 
 ### estadoPagamento
 > * CONFIRMAÇÃO DO CARTÃO
