@@ -1,1 +1,1 @@
-a
+![](https://cdn.discordapp.com/attachments/820389075022118975/830243627791024198/NAREGUA_MDE.png)
