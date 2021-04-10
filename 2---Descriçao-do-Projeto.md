@@ -1,4 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830238189896859658/NAREGUA_DescripPROJ.png)
+
+Criação de um serviço que facilita a comunicação entre cabelereiros e clientes. O pedido dentro do aplicativo é agendado e executado por um profissional à escolha do cliente.
+
 ***
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830273239468343296/NAREGUA_Classes.png)
 
