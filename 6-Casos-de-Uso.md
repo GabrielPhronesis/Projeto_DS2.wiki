@@ -1,8 +1,10 @@
 
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833053505463517204/NAREGUA_Casos_de_uso.png)
 
+Diagrama
+![](https://cdn.discordapp.com/attachments/820389075022118975/833094568429223966/unknown.png)
 
-### **Nome:** Registrar Cliente
+###  Registrar Cliente
 **Atores:** Cliente
 **Resumo:** Faz um cadastro para acesso do cliente ao sistema
 **Pré-condições:** Dados do Cliente.
@@ -22,4 +24,4 @@
 2. Volta ao passo 4.
 **Fluxo Alternativo (Verificação de dados inválidos):**
 1. Sistema verifica alguma invalidade nos dados.
-2. ![](https://cdn.discordapp.com/attachments/820389075022118975/833094568429223966/unknown.png)Volta ao passo 4.
+2. Volta ao passo 4.
