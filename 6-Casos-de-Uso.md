@@ -56,3 +56,18 @@
 1. Sistema verifica alguma invalidade nos dados.
 2. Volta ao passo 4.
 
+### Selecionar profissional
+**Atores:** Cliente
+
+**Resumo:** Seleciona o profissional desejado no aplicativo e os serviços desejados
+
+**Pré-condição:** Ter registro no aplicativo, ter algum profissional na área escolhida
+
+**Fluxo Principal:**
+1. Sistema mostra todos os profissionais disponíveis na área de cadastro
+2. Cliente faz busca por um profissional que ele deseja e seleciona
+3. Sistema mostra informações do profissional e serviços que podem ser realizados por aquele profissional
+4. Cliente seleciona um serviço
+5. Sistema mostra especificações daquele serviço
+6. Cliente coloca quantidade dos serviços desejados e confirma
+7. Sistema mostra informações mostra total, informações de pagamento e agenda o horário.
