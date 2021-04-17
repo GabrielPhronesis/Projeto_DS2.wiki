@@ -84,3 +84,16 @@
 **Fluxo Alternativo (Profissional recusa):**
 1. Profissional recusa pedido.
 2. Volta para o passo 1
+
+### Avalia Serviço
+**Atores:** Cliente
+
+**Resumo:** Faz avaliação sobre o serviço realizado
+
+**Pré-condição:** Após o pedido estar concluído
+
+**Fluxo Principal:**
+1. Sistema mostra avaliação após o serviço ser executado
+2. Cliente coloca a nota e uma comentário sobre o serviço
+3. Sistema registra avaliação no perfil do profissional.
+
