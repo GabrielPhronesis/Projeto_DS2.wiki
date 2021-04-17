@@ -56,8 +56,8 @@
 1. Sistema verifica alguma invalidade nos dados.
 2. Volta ao passo 4.
 
-### Selecionar profissional
-**Atores:** Cliente
+### Fazer Pedido
+**Atores:** Cliente, Sistema de pagamento e Profissional
 
 **Resumo:** Seleciona o profissional desejado no aplicativo e os serviços desejados
 
@@ -71,8 +71,16 @@
 5. Sistema mostra especificações daquele serviço
 6. Cliente coloca quantidade dos serviços desejados e confirma
 7. Sistema mostra informações mostra total, informações de pagamento e agenda o horário.
-Cliente verifica e confirma pedido.
+8. Cliente verifica e confirma pedido.
 9. Sistema de pagamento verifica o pagamento feito pelo cliente 
 10. Profissional confirma pedido
 11. Sistema registra pedido e envia confirmação do profissional para o cliente
 
+**Fluxo Alternativo (Pagamento inválido):**
+1. Sistema de pagamento verifica o pagamento foi inválido
+2. Sistema mostra que pagamento foi inválido
+3. Volta para o passo 7
+
+**Fluxo Alternativo (Profissional recusa):**
+1. Profissional recusa pedido.
+2. Volta para o passo 1
