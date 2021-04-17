@@ -71,3 +71,4 @@
 5. Sistema mostra especificações daquele serviço
 6. Cliente coloca quantidade dos serviços desejados e confirma
 7. Sistema mostra informações mostra total, informações de pagamento e agenda o horário.
+8. Cliente verifica e confirma pedido. 
