@@ -105,7 +105,7 @@
 
 **Pré-condições:** Dados do profissional
 
-**Fluxo Principal: **
+**Fluxo Principal:**
 1.	Profissional acessa o aplicativo.
 2.	Sistema mostra opção de cadastro e login.
 3.	Profissional escolhe opção de cadastro.
