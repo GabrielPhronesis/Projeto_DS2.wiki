@@ -106,21 +106,45 @@
 **Pré-condições:** Dados do profissional
 
 **Fluxo Principal:**
-1.	Profissional acessa o aplicativo.
-2.	Sistema mostra opção de cadastro e login.
-3.	Profissional escolhe opção de cadastro.
-4.	Sistema mostra tela de cadastro.
-5.	Profissional coloca seus dados e envia.
-6.	Sistema verifica dados.
-7.	Sistema autoriza registro.
-8.	Sistema aloca profissional nos dados.
-9.	Sistema redireciona para tela inicial do aplicativo.
+1. Profissional acessa o aplicativo.
+2. Sistema mostra opção de cadastro e login.
+3. Profissional escolhe opção de cadastro.
+4. Sistema mostra tela de cadastro.
+5. Profissional coloca seus dados e envia.
+6. Sistema verifica dados.
+7. Sistema autoriza registro.
+8. Sistema aloca profissional nos dados.
+9. Sistema redireciona para tela inicial do aplicativo.
 
 **Fluxo Alternativo (Verificação de dados repetidos):**
-1.	Sistema verifica que dados utilizados estão sendo usados por outro profissional.
-2.	Volta ao passo 4.
+1. Sistema verifica que dados utilizados estão sendo usados por outro profissional.
+2. Volta ao passo 4.
 
 **Fluxo Alternativo (Verificação de dados inválidos):**
-1.	Sistema verifica alguma invalidade nos dados.
-2.	Volta ao passo 4.
+1. Sistema verifica alguma invalidade nos dados.
+2. Volta ao passo 4.
 
+### Manter Perfil
+**Atores:** Profissional
+
+**Resumo:** Mantém os dados do profissional atualizado.
+
+**Pré-condições:** Dados do Cliente
+
+**Fluxo Principal:** 
+1. Profissional coloca na tela de perfil
+2. Sistema exibe perfil com a opção de editar
+3. Profissional seleciona editar perfil
+4. Sistema mostra campos para edição
+5. Profissional coloca seus dados e envia
+6. Sistema verifica dados
+7. Sistema autoriza edição
+8. Sistema aloca dados do profissional
+9. Sistema redireciona para de perfil.
+
+Fluxo Alternativo (Verificação de dados repetidos):
+1. Sistema verifica que dados utilizados estão sendo usados por outro profissional
+2. Volta ao passo 4.
+Fluxo Alternativo (Verificação de dados inválidos):
+1. Sistema verifica alguma invalidade nos dados.
+2. Volta ao passo 4.
