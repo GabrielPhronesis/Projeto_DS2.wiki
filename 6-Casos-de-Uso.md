@@ -25,6 +25,7 @@
 **Fluxo Alternativo (Verificação de dados repetidos):**
 1. Sistema verifica que dados utilizados estão sendo usados por outro cliente.
 2. Volta ao passo 4.
+
 **Fluxo Alternativo (Verificação de dados inválidos):**
 1. Sistema verifica alguma invalidade nos dados.
 2. Volta ao passo 4.
