@@ -1,7 +1,7 @@
 
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833053505463517204/NAREGUA_Casos_de_uso.png)
 
-Diagrama
+## Diagrama
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833094568429223966/unknown.png)
 
 ###  Registrar Cliente
