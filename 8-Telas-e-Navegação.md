@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/820389075022118975/833053782979903528/NAREGUA_Telas_e_navegacao.png)
