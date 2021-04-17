@@ -5,9 +5,12 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833094568429223966/unknown.png)
 
 ###  Registrar Cliente
-**Atores:** Cliente> 
+**Atores:** Cliente
+
 **Resumo:** Faz um cadastro para acesso do cliente ao sistema
+
 **Pré-condições:** Dados do Cliente.
+
 **Fluxo Principal:** 
 1. Cliente acessa o aplicativo.
 2. Sistema mostra opção de cadastro e login.
