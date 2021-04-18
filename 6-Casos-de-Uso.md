@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833132679213875200/unknown.png)
 
 ## Diagrama
-![](https://cdn.discordapp.com/attachments/820389075022118975/833102188896845864/unknown.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/833132679213875200/unknown.png)
 
 ###  Registrar Cliente
 **Atores:** Cliente
