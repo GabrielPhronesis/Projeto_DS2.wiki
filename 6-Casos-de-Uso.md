@@ -149,3 +149,19 @@ Fluxo Alternativo (Verificação de dados inválidos):
 1. Sistema verifica alguma invalidade nos dados.
 2. Volta ao passo 4.
 
+
+### Registrar serviço
+**Atores:** Profissional
+
+**Resumo:** Coloca os serviços do profissional para venda no aplicativo
+
+**Pré-condições:** Profissional estar registrado no aplicativo.
+
+**Fluxo Principal:** 
+1. Sistema mostra opção de registrar serviço 
+2. Profissional seleciona opção de registrar serviço
+3. Sistema mostra campos para registrar serviço
+4. Profissional coloca informações do serviço e confirma 
+5. Sistema registrar serviço
+
+
