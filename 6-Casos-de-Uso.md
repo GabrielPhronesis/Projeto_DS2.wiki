@@ -184,3 +184,14 @@ Fluxo Alternativo (Verificação de dados inválidos):
 10. Profissional faz serviço e finaliza Serviço
 11. Sistema mostra para profissional quantidade que foi recebida e adiciona no saldo.
 
+### Avalia Cliente
+**Atores:** Profissional
+
+**Resumo:** Faz avaliação sobre o cliente
+
+**Pré-condição:** Após o serviço estar concluído
+
+**Fluxo Principal:**
+1. Sistema mostra avaliação após o serviço ser executado
+2. Profissional coloca a nota e uma comentário sobre o cliente
+3. Sistema registra avaliação no perfil do cliente
