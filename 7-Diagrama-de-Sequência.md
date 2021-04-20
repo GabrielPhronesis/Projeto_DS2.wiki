@@ -20,6 +20,18 @@
 
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833902546732580874/unknown.png)
 
-### Registrar Profissional:
+### Manter Perfil:
 
-![](https://cdn.discordapp.com/attachments/820389075022118975/833902546732580874/unknown.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/833903318781788220/unknown.png)
+
+### Registrar serviço:
+
+![](https://cdn.discordapp.com/attachments/820389075022118975/833903684173692953/unknown.png)
+
+### Registra atendimento:
+
+![](https://cdn.discordapp.com/attachments/820389075022118975/833904178480545792/unknown.png)
+
+### Avalia Cliente:
+
+![](https://cdn.discordapp.com/attachments/820389075022118975/833902983333806090/unknown.png)
