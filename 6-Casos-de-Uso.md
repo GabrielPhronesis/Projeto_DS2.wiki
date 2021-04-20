@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833053505463517204/NAREGUA_Casos_de_uso.png)
 
 ## Diagrama
-![](https://cdn.discordapp.com/attachments/820389075022118975/833888876623298580/unknown.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/833889312063881246/unknown.png)
 
 ###  Registrar Cliente
 **Atores:** Cliente
@@ -167,15 +167,20 @@ Fluxo Alternativo (Verificação de dados inválidos):
 ### Registra atendimento
 **Atores:** Profissional
 
-**Resumo:** Coloca os serviços do profissional para venda no aplicativo
+**Resumo:** Registra o processo de atendimento
 
-**Pré-condições:** Profissional estar registrado no aplicativo.
+**Pré-condições:** A solicitação de fazer pedido ter sido aceita
 
 **Fluxo Principal:** 
-1. Sistema mostra opção de registrar serviço 
-2. Profissional seleciona opção de registrar serviço
-3. Sistema mostra campos para registrar serviço
-4. Profissional coloca informações do serviço e confirma 
-5. Sistema registrar serviço
-
+1. Sistema mostra agendamentos dos cortes
+2. Profissional seleciona agendamento do hórario
+3. Sistema mostra opção de iniciar processo
+4. Profissional inicia o processo  
+5. Sistema manda mensagem para cliente que o profissional está a caminho
+6. Sistema mostra para profissional opção de check-in
+7. Profissional vai ate a casa e escolhe opção de check-in
+8. Sistema manda mensagem para cliente que profissional chegou
+9. Sistema mostra para profissional opção de adicionar itens ao pedido e de fininalizar
+10. Profissional faz serviço e finaliza Serviço
+11. Sistema mostra para profissional quantidade que foi recebida e adiciona no saldo.
 
