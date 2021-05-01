@@ -1,6 +1,8 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830240664624955392/NAREGUA_DDA.png)
 
 ***
+## 3.0
+![](https://cdn.discordapp.com/attachments/820389075022118975/838169785882640384/unknown.png)
 
 ## 2.0
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830196007823867924/unknown.png)
