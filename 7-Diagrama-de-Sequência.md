@@ -9,7 +9,7 @@
 
 
 
-### Registra atendimento:
+### Registra serviço:
 
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833904178480545792/unknown.png)
 
