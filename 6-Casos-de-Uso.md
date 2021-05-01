@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833053505463517204/NAREGUA_Casos_de_uso.png)
 
 ## Diagrama
-![](https://cdn.discordapp.com/attachments/820389075022118975/833889312063881246/unknown.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/837970915996073994/unknown.png)
 
 ###  Registrar Cliente
 **Atores:** Cliente
@@ -166,6 +166,8 @@ Fluxo Alternativo (Verificação de dados inválidos):
 
 ### Registra atendimento
 **Atores:** Profissional
+
+**Atores Secundarios:** Cliente
 
 **Resumo:** Registra o processo de atendimento
 
