@@ -2,7 +2,7 @@
 
 ***
 ## 3.0
-![](https://cdn.discordapp.com/attachments/820389075022118975/838169785882640384/unknown.png)
+![](https://cdn.discordapp.com/attachments/820389075022118975/838193185376698380/unknown.png)
 
 ## 2.0
 ![](https://cdn.discordapp.com/attachments/820389075022118975/830196007823867924/unknown.png)
