@@ -1,16 +1,25 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/833053740235620463/NAREGUA_DDS.png)
 
+### Diagramas Profissional
 
+## Registra Profissional
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218106348503071/RegistraProfissional.jpg)
 
+## Registra Serviço
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218118495731742/RegistraServico.jpg)
 
-### Fazer Pedido:
+## Avalia Cliente
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218123667308564/AvaliaCliente.jpg)
 
-![](https://cdn.discordapp.com/attachments/820389075022118975/833902344134852618/unknown.png)
+### Diagramas Cliente
 
+## Registra Cliente
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218116561371156/RegistraCliente.jpg)
 
+## Avalia Serviço
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218120759476244/AvaliaServico.jpg)
 
-### Registra Atendimento:
-
-![](https://cdn.discordapp.com/attachments/820389075022118975/833904178480545792/unknown.png)
+## Cancela Serviço
+![](https://cdn.discordapp.com/attachments/820389075022118975/842218124077826069/CancelarServico.jpg)
 
 
