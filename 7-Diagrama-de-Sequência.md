@@ -11,6 +11,9 @@
 ### Registra Serviço
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218118495731742/RegistraServico.jpg)
 
+### Atualiza Status
+![](https://cdn.discordapp.com/attachments/820389075022118975/842526776239456276/AtualizaStatus.jpg)
+
 ### Avalia Cliente
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218123667308564/AvaliaCliente.jpg)
 
