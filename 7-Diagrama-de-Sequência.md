@@ -12,7 +12,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218118495731742/RegistraServico.jpg)
 
 ### Atualiza Status
-![](https://cdn.discordapp.com/attachments/820389075022118975/842526776239456276/AtualizaStatus.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/844699431881277470/AtualizaStatus.jpg)
 
 ### Avalia Cliente
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218123667308564/AvaliaCliente.jpg)
@@ -20,10 +20,13 @@
 ## Diagramas Cliente
 
 ### Registra Cliente
-![](https://cdn.discordapp.com/attachments/820389075022118975/842218116561371156/RegistraCliente.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/844700603825520680/RegistraCliente.jpg)
 
 ### Mater Perfil Cliente
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842508891672543302/ManterPerfilCliente.jpg)
+
+### Fazer Pedido
+![](https://cdn.discordapp.com/attachments/820389075022118975/844699431881277470/AtualizaStatus.jpg)
 
 ### Avalia Serviço
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218120759476244/AvaliaServico.jpg)
