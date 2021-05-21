@@ -1,1 +1,1 @@
-a
+![](https://cdn.discordapp.com/attachments/820389075022118975/845388438454796328/NAREGUA_DiagramaClasses.png)
