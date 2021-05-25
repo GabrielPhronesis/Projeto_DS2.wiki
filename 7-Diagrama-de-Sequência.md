@@ -26,7 +26,7 @@
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842508891672543302/ManterPerfilCliente.jpg)
 
 ### Fazer Pedido
-![](https://cdn.discordapp.com/attachments/820389075022118975/844699431881277470/AtualizaStatus.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/846553316459937872/FazerPedido.jpg)
 
 ### Avalia Serviço
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218120759476244/AvaliaServico.jpg)
