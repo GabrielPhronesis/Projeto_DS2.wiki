@@ -3,10 +3,10 @@
 ## Diagramas Profissional
 
 ### Registra Profissional
-![](https://cdn.discordapp.com/attachments/820389075022118975/842218106348503071/RegistraProfissional.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/847945522999853106/RegistraProfissional.jpg)
 
 ### Manter Perfil Profissional
-![](https://cdn.discordapp.com/attachments/820389075022118975/842508889390972938/ManterPerfilProfissional.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/847945526589652992/ManterPerfilProfissional.jpg)
 
 ### Registra Serviço
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218118495731742/RegistraServico.jpg)
@@ -20,13 +20,13 @@
 ## Diagramas Cliente
 
 ### Registra Cliente
-![](https://cdn.discordapp.com/attachments/820389075022118975/844700603825520680/RegistraCliente.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/847945529090506782/RegistraCliente.jpg)
 
-### Mater Perfil Cliente
-![](https://cdn.discordapp.com/attachments/820389075022118975/842508891672543302/ManterPerfilCliente.jpg)
+### Manter Perfil Cliente
+![](https://cdn.discordapp.com/attachments/820389075022118975/847945524689502265/ManterPerfilCliente.jpg)
 
 ### Fazer Pedido
-![](https://cdn.discordapp.com/attachments/820389075022118975/846553316459937872/FazerPedido.jpg)
+![](https://cdn.discordapp.com/attachments/820389075022118975/847945707096768542/FazerPedido.jpg)
 
 ### Avalia Serviço
 ![](https://cdn.discordapp.com/attachments/820389075022118975/842218120759476244/AvaliaServico.jpg)
