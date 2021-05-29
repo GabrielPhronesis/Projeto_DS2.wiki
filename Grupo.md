@@ -13,7 +13,4 @@
 > Cursando Sistemas de Informação na Universidade Presbiteriana Mackenzie.
 ***
 
-## Lucas Pereira Pires
-### TIA: 32078935
-> Cursando Sistemas de Informação na Universidade Presbiteriana Mackenzie.
-> > OBS: Membro do grupo apenas nas matérias: Banco de Dados, Programação de Sistemas II, Estrutura de Dados
+
